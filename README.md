@@ -81,23 +81,7 @@ Projek-Kalkulator-FIFA/
 
 ## 🚀 Cara Menjalankan Aplikasi
 
-Aplikasi ini tidak memerlukan instalasi framework atau database tambahan.
-
-1. Clone repository:
-
-   ```bash
-   git clone https://github.com/SupRyles/Projek-Kalkulator-FIFA.git
-   ```
-
-2. Masuk ke direktori proyek:
-
-   ```bash
-   cd Projek-Kalkulator-FIFA
-   ```
-
-3. Buka file `index.html` menggunakan browser.
-
-4. Aplikasi siap digunakan!
+Aplikasi ini dapat dijalankan melalui link Vercel berikut: https://fifa-ranking-points-calculator.vercel.app/
 
 ## 📌 Cara Penggunaan
 
@@ -141,10 +125,3 @@ Formula perhitungan mengacu pada sistem FIFA World Ranking.
 **Made by Ryles**
 
 Instagram: [@ryl.hns](https://www.instagram.com/ryl.hns/)
-
----
-
-<p align="center">
-  ⚽ <b>FIFA Ranking Points Calculator</b><br>
-  Calculate. Compare. Understand FIFA Rankings.
-</p>
